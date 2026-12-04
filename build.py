@@ -10,7 +10,7 @@ import json
 NAME = "Hűvösvölgyi Autókozmetika"
 TEL = "+36209245823"
 TEL_TXT = "06 20 924 5823"
-MAIL = "info@pelda.hu"         # TODO: valódi e-mail
+MAIL = "shaolin1viktor@gmail.com"
 FB = "https://www.facebook.com/people/H%C5%B1v%C3%B6sv%C3%B6lgyi-Aut%C3%B3kozmetika/100054352338659/"
 PLACE = "1029 Budapest, Ördögárok utca 90."
 MAPS = "https://www.google.com/maps/search/?api=1&query=H%C5%B1v%C3%B6sv%C3%B6lgyi+Aut%C3%B3kozmetika+%C3%96rd%C3%B6g%C3%A1rok+u.+90+Budapest"
