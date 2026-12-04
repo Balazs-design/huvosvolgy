@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kapcsolat és időpontkérés | Hűvösvölgyi Autókozmetika</title>
+<meta name="description" content="Kérjen időpontot autókozmetikára Hűvösvölgyben telefonon vagy az űrlapon.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:title" content="Kapcsolat és időpontkérés | Hűvösvölgyi Autókozmetika">
+<meta property="og:description" content="Kérjen időpontot autókozmetikára Hűvösvölgyben telefonon vagy az űrlapon.">
+<meta property="og:image" content="img/foto/corvette.jpg">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">Hűvösvölgyi <span>Autókozmetika</span></a>
+    <nav class="nav__links" aria-label="Fő menü"><a href="szolgaltatasok.html">Szolgáltatások</a><a href="arak.html">Árak</a><a href="rolunk.html">Rólunk</a><a href="kapcsolat.html" aria-current="page">Kapcsolat</a></nav>
+    <a class="btn nav__cta" href="kapcsolat.html">Időpontot kérek</a>
+    <button class="nav__toggle" aria-label="Menü" aria-expanded="false" aria-controls="menu"><span></span></button>
+  </div>
+</header>
+<div class="overlay" id="menu">
+  <a class="big" href="index.html">Főoldal</a><a class="big" href="szolgaltatasok.html">Szolgáltatások</a><a class="big" href="arak.html">Árak</a><a class="big" href="rolunk.html">Rólunk</a><a class="big" href="kapcsolat.html" aria-current="page">Kapcsolat</a>
+  <div class="overlay__foot">
+    <a class="tel" href="tel:+36209245823">06 20 924 5823</a>
+    <a class="btn btn--solid" href="kapcsolat.html" style="justify-content:center">Időpontot kérek</a>
+  </div>
+</div>
+<main id="tartalom">
+<section class="phero" style="padding-bottom:48px">
+  <div class="wrap">
+    <h1 class="enter">Kapcsolat</h1>
+    <p class="lead enter" style="--d:.2s">Hívjon, vagy írja meg az űrlapon, milyen autóval jönne és mit szeretne. Munkanapokon pár órán belül visszajelzünk.</p>
+  </div>
+</section>
+<section class="sec--tight" style="padding-top:24px">
+  <div class="wrap contact">
+    <dl class="cinfo rv">
+      <div><dt>Telefon</dt><dd><a href="tel:+36209245823" class="ulink">06 20 924 5823</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:info@pelda.hu" class="ulink" data-assumed>info@pelda.hu</a></dd></div>
+      <div><dt>Cím</dt><dd>1029 Budapest, Ördögárok utca 90.<small>Budapest II. kerület, Hűvösvölgy · <a class="ulink" href="https://www.google.com/maps/search/?api=1&query=H%C5%B1v%C3%B6sv%C3%B6lgyi+Aut%C3%B3kozmetika+%C3%96rd%C3%B6g%C3%A1rok+u.+90+Budapest" target="_blank" rel="noopener">Útvonalterv a Google Térképen</a></small></dd></div>
+      <div><dt>Nyitvatartás</dt><dd><a class="ulink" href="https://www.google.com/maps/search/?api=1&query=H%C5%B1v%C3%B6sv%C3%B6lgyi+Aut%C3%B3kozmetika+%C3%96rd%C3%B6g%C3%A1rok+u.+90+Budapest" target="_blank" rel="noopener">Aktuális nyitvatartás a Google Térképen</a><small>Hívás előtt érdemes ránézni, ünnepnapokon változhat.</small></dd></div>
+      <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/people/H%C5%B1v%C3%B6sv%C3%B6lgyi-Aut%C3%B3kozmetika/100054352338659/" class="ulink" target="_blank" rel="noopener">Hűvösvölgyi Autókozmetika</a></dd></div>
+    </dl>
+    <form class="form rv" style="--d:.15s" data-mail="info@pelda.hu" novalidate>
+      <div class="form__fields">
+        <div class="row">
+          <div class="field"><label for="f-nev">Név</label><input id="f-nev" name="nev" autocomplete="name" required></div>
+          <div class="field"><label for="f-tel">Telefonszám</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="f-auto">Autó típusa</label><input id="f-auto" name="auto" placeholder="pl. Škoda Octavia kombi"></div>
+          <div class="field"><label for="f-szolg">Szolgáltatás</label><select id="f-szolg" name="szolg"><option value="Kézi külső mosás" data-id="mosas">Kézi külső mosás</option><option value="Belső takarítás" data-id="belso">Belső takarítás</option><option value="Kárpittisztítás" data-id="karpit">Kárpittisztítás</option><option value="Polírozás" data-id="polir">Polírozás</option><option value="Kerámia bevonat" data-id="keramia">Kerámia bevonat</option><option value="Felni és fényszóró" data-id="felni">Felni és fényszóró</option><option>Még nem tudom, segítsenek</option></select></div>
+        </div>
+        <div class="field"><label for="f-nap">Melyik nap lenne jó?</label><input id="f-nap" name="nap" placeholder="pl. jövő kedd délelőtt"></div>
+        <div class="field"><label for="f-uzenet">Üzenet</label><textarea id="f-uzenet" name="uzenet" rows="3" placeholder="Bármi, amit érdemes tudnunk az autóról"></textarea></div>
+        <div style="display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center">
+          <button class="btn btn--solid" type="submit">Időpontot kérek <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button>
+          <span class="hint">A gomb megnyitja a levelezőjét egy előre kitöltött üzenettel.</span>
+        </div>
+      </div>
+      <div class="form__done" role="status">
+        <h3>Már csak el kell küldenie</h3>
+        <p>Megnyílt a levelezője az előre kitöltött üzenettel. Ha nem nyílt meg, hívjon minket: <a class="ulink" href="tel:+36209245823">06 20 924 5823</a></p>
+      </div>
+    </form>
+  </div>
+</section>
+<script>
+(function(){var m=location.search.match(/szolg=([a-z]+)/);if(!m)return;var o=document.querySelector('#f-szolg option[data-id="'+m[1]+'"]');if(o)o.selected=true;})();
+</script></main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">Hűvösvölgyi <span>Autókozmetika</span></a>
+        <p>Kézi autómosás és autókozmetika a II. kerületben, az Ördögárok utcában.</p>
+      </div>
+      <div><h4>Oldalak</h4><ul><li><a href="index.html">Főoldal</a></li><li><a href="szolgaltatasok.html">Szolgáltatások</a></li><li><a href="arak.html">Árak</a></li><li><a href="rolunk.html">Rólunk</a></li><li><a href="kapcsolat.html">Kapcsolat</a></li></ul></div>
+      <div><h4>Kapcsolat</h4><ul>
+        <li><a href="tel:+36209245823">06 20 924 5823</a></li>
+        <li><a href="mailto:info@pelda.hu" data-assumed>info@pelda.hu</a></li>
+        <li><a href="kapcsolat.html">Időpontkérés</a></li>
+      </ul></div>
+      <div><h4>Itt is megtalál</h4><ul>
+        <li><a href="https://www.facebook.com/people/H%C5%B1v%C3%B6sv%C3%B6lgyi-Aut%C3%B3kozmetika/100054352338659/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&query=H%C5%B1v%C3%B6sv%C3%B6lgyi+Aut%C3%B3kozmetika+%C3%96rd%C3%B6g%C3%A1rok+u.+90+Budapest" target="_blank" rel="noopener">Google Térkép</a></li>
+      </ul></div>
+    </div>
+    <div class="footer__bar">
+      <span>© 2026 Hűvösvölgyi Autókozmetika</span>
+      <span>1029 Budapest, Ördögárok utca 90.</span>
+    </div>
+  </div>
+</footer>
+<div class="callbar" aria-hidden="false">
+  <a href="kapcsolat.html">Időpontot kérek</a>
+  <a href="tel:+36209245823">Hívás</a>
+</div>
+<script src="js/site.js" defer></script>
+</body>
+</html>
